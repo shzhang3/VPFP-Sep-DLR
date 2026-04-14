@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vpfp-dlr"
+version = "0.1.0"
+description = "JAX implementations of low-rank IMEX solvers for the VPFP system"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+authors = [
+  { name = "Shiheng Zhang" },
+  { name = "Jingwei Hu" }
+]
+dependencies = [
+  "jax>=0.4.25",
+  "jaxlib>=0.4.25",
+  "numpy>=1.26",
+  "matplotlib>=3.8"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

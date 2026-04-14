@@ -1,0 +1,19 @@
+{
+  "base_simulation": {
+    "nx": 64,
+    "nv": 64,
+    "x_min": 0.0,
+    "x_max": 1.0,
+    "v_min": -6.0,
+    "v_max": 6.0,
+    "dt": 0.001,
+    "t_max": 0.005,
+    "rank": 10,
+    "eps0_base": 1.0,
+    "field_solver": "upwind"
+  },
+  "dt_factors": [1.0, 0.5, 0.25, 0.125, 0.0625],
+  "eps_values": [1.0, 1e-06],
+  "initializer": "figure1_first_order_convergence",
+  "output": "figs/dt_convergence_f_eps1_vs_eps1e-6.png"
+}

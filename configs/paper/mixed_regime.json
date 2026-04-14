@@ -1,0 +1,19 @@
+{
+  "simulation": {
+    "nx": 100,
+    "nv": 128,
+    "x_min": -1.0,
+    "x_max": 1.0,
+    "v_min": -6.0,
+    "v_max": 6.0,
+    "dt": 0.0001,
+    "t_max": 0.3,
+    "rank": 13,
+    "history_save_interval": 100,
+    "eps0_base": 0.001,
+    "field_solver": "upwind"
+  },
+  "initializer": "mixed_regime",
+  "output_dir": "figs/mixed",
+  "snapshot_times": [0.1, 0.3]
+}

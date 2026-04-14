@@ -1,0 +1,18 @@
+{
+  "base_simulation": {
+    "nx": 64,
+    "nv": 64,
+    "x_min": 0.0,
+    "x_max": 1.0,
+    "v_min": -6.0,
+    "v_max": 6.0,
+    "dt": 0.0025,
+    "t_max": 0.1,
+    "rank": 10,
+    "eps0_base": 0.001,
+    "field_solver": "upwind"
+  },
+  "eps_values": [0.001, 0.0001, 1e-05, 1e-06],
+  "initializer": "figure1_first_order_ap",
+  "output": "figs/ap_test_mixed_regime_low-rank.png"
+}

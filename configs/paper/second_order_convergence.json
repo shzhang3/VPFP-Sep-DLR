@@ -1,0 +1,24 @@
+{
+  "base_simulation": {
+    "nx": 64,
+    "nv": 64,
+    "x_min": 0.0,
+    "x_max": 1.0,
+    "v_min": -6.0,
+    "v_max": 6.0,
+    "dt": 0.00005,
+    "t_max": 0.0005,
+    "rank": 10,
+    "eps0_base": 1.0,
+    "field_solver": "upwind"
+  },
+  "cases": [
+    {"eps": 1.0, "rank": 15},
+    {"eps": 1e-06, "rank": 6}
+  ],
+  "dt_factors": [1.0, 0.5, 0.25, 0.125, 0.0625],
+  "initializer": "figure1_second_order_convergence",
+  "output": "figs/dt_convergence_f_lowrank_second_order.png",
+  "s_step_variant": "explicit_predictor_corrector",
+  "final_field_source": "use_predicted_next"
+}

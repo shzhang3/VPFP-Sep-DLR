@@ -1,0 +1,21 @@
+{
+  "base_simulation": {
+    "nx": 100,
+    "nv": 128,
+    "x_min": 0.0,
+    "x_max": 1.0,
+    "v_min": -6.0,
+    "v_max": 6.0,
+    "dt": 0.001,
+    "t_max": 0.1,
+    "rank": 6,
+    "eps0_base": 1.0,
+    "field_solver": "spectral"
+  },
+  "initializer": "bump_on_tail",
+  "output_dir": "figs/two_beam",
+  "regimes": [
+    {"tag": "kinetic", "eps": 1.0, "t_max": 0.1, "snapshot_time": 0.1},
+    {"tag": "fluid", "eps": 1e-06, "t_max": 0.5, "snapshot_time": 0.5}
+  ]
+}
