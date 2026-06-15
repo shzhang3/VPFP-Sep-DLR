@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the accompanying manuscript."
+message: "If you use this code, please cite the associated article."
 title: "A Separable and Asymptotic-Preserving Dynamical Low-Rank Method for the Vlasov-Poisson-Fokker-Planck System"
 authors:
   - family-names: Zhang

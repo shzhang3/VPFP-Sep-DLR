@@ -6,9 +6,8 @@ It includes:
 
 - first-order and second-order low-rank IMEX solvers for the 1D1V VPFP system,
 - a first-order full-tensor reference solver,
-- manuscript-aligned experiment configurations under `configs/paper/`,
-- lightweight regression tests, and
-- the manuscript snapshot under `paper/`.
+- published-figure experiment configurations under `configs/paper/`, and
+- lightweight regression tests.
 
 ## Repository layout
 
@@ -26,9 +25,8 @@ src/vpfp_dlr/
     second_order.py      Second-order convergence/AP figures
     mixed_regime.py      Mixed-regime figures
     bump_on_tail.py      Bump-on-tail figures
-configs/paper/           JSON configs for the manuscript figures
+configs/paper/           JSON configs for the published figures
 scripts/                 Command-line entrypoints for each experiment suite
-paper/                   Manuscript TeX source and PDF snapshot
 tests/                   Small regression tests
 ```
 
@@ -46,9 +44,9 @@ python -m pip install -e .[dev]
 
 If you need a platform-specific `jax` / `jaxlib` wheel, install it first and then install this package.
 
-## Reproducing the manuscript figures
+## Reproducing the published figures
 
-Run all manuscript experiments:
+Run all figure-generation experiments:
 
 ```bash
 python scripts/reproduce_paper_figures.py
